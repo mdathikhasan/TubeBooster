@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Creator Toolkit",
+  "description": "An all-in-one professional toolkit for YouTube content creators with video ideas, scriptwriting, thumbnail generation, SEO optimization, and channel performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
